@@ -41,10 +41,24 @@ ul {
   list-style: none;
 }
 
+.font-number {
+  font-family: "Space Mono";
+}
+
 .container {
   max-width: 1050px;
   margin: 0 auto;
   border: 1px solid red;
+}
+
+.heading-h3 {
+  font-size: var(--font-h3);
+
+  font-weight: var(--font-weight-semibold);
+}
+
+.color-light {
+  color: var(--color-text);
 }
 
 .header {
@@ -52,6 +66,12 @@ ul {
   justify-content: space-between;
   padding: 20px 50px;
   align-items: center;
+}
+
+.headline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .header__desktop-menu {
@@ -121,6 +141,10 @@ ul {
   max-width: 510px;
 }
 
+.section-padding {
+  padding-block: 80px;
+}
+
 /* .hero__headline {
   display: flex;
   flex-direction: column;
@@ -172,4 +196,79 @@ ul {
   display: flex;
   justify-content: space-between;
   gap: 30px;
+}
+
+.artist-card__photo {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.headline__subhead {
+  line-height: var(--line-height-xxl);
+  font-size: var(--font-h5);
+  color: var(--color-text);
+}
+
+.trending-collection__collection {
+  display: flex;
+  margin-top: 60px;
+  justify-content: space-between;
+}
+
+.trending-collection__card {
+}
+
+.photo-radius {
+  border-radius: 20px;
+}
+
+.trending-collection__primary-photo {
+  width: 330px;
+  height: 330px;
+  margin-bottom: 15px;
+}
+
+.trending-collection__additional-photos {
+  display: flex;
+  gap: 15px;
+}
+
+.trending-collection__additional-photo {
+  width: 100px;
+  height: 100px;
+}
+
+.trending-collection__info {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.trending-collection__number {
+  color: white;
+  background-color: var(--background-filled);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--font-h5);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-xxl);
+}
+
+.heading-h5 {
+  color: var(--color-text);
+  font-size: var(--font-h5);
+  font-weight: 600;
+}
+
+.artist-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.artist-card__name {
+  font-size: 16px;
 }
