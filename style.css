@@ -338,3 +338,102 @@ ul {
   background-color: var(--background-color-dark);
   line-height: 30px;
 }
+
+.categories__card {
+  background-color: var(--color-background-secondary);
+  overflow: hidden;
+}
+
+.categories__name {
+  color: var(--color-text);
+  padding: 20px 0px 25px 30px;
+}
+
+.categories__photo {
+  width: 240px;
+  height: 240px;
+  background-size: cover;
+  filter: blur(15px);
+}
+
+.categories__photo-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.categories__cards-wrapper {
+  margin-top: 60px;
+}
+
+.categories__photo-wrapper::after {
+  transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+}
+
+.categories__card:nth-child(1) .categories__photo {
+  background-image: url(img/shine.png);
+}
+
+.categories__card:nth-child(2) .categories__photo {
+  background-image: url(img/gorilla.png);
+}
+
+.categories__card:nth-child(3) .categories__photo {
+  background-image: url(img/music.png);
+}
+
+.categories__card:nth-child(4) .categories__photo {
+  background-image: url(img/photography.png);
+}
+
+.categories__card:nth-child(5) .categories__photo {
+  background-image: url(img/video.png);
+}
+
+.categories__card:nth-child(6) .categories__photo {
+  background-image: url(img/utility.png);
+}
+
+.categories__card:nth-child(7) .categories__photo {
+  background-image: url(img/sport.png);
+}
+
+.categories__card:nth-child(8) .categories__photo {
+  background-image: url(img/virtual\ worlds.png);
+}
+
+.categories__card:nth-child(1) .categories__photo-wrapper::after {
+  content: url(img/PaintBrush.png);
+}
+
+.categories__card:nth-child(2) .categories__photo-wrapper::after {
+  content: url(img/Swatches.png);
+}
+
+.categories__card:nth-child(3) .categories__photo-wrapper::after {
+  content: url(img/MusicNotes.png);
+}
+
+.categories__card:nth-child(4) .categories__photo-wrapper::after {
+  content: url(img/Camera.png);
+}
+
+.categories__card:nth-child(5) .categories__photo-wrapper::after {
+  content: url(img/VideoCamera.png);
+}
+
+.categories__card:nth-child(6) .categories__photo-wrapper::after {
+  content: url(img/MagicWand.png);
+}
+
+.categories__card:nth-child(7) .categories__photo-wrapper::after {
+  content: url(img/Basketball.png);
+}
+
+.categories__card:nth-child(8) .categories__photo-wrapper::after {
+  content: url(img/Planet.png);
+}
