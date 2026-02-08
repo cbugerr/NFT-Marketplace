@@ -48,7 +48,7 @@ ul {
 .container {
   max-width: 1050px;
   margin: 0 auto;
-  border: 1px solid red;
+  /* border: 1px solid red; */
 }
 
 .heading-h3 {
@@ -70,8 +70,20 @@ ul {
 
 .headline {
   display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.headline__wrapper {
+  display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+.flex-cards-wrapper {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
 }
 
 .header__desktop-menu {
@@ -118,6 +130,10 @@ ul {
 
 .button_filled {
   background-color: var(--background-filled);
+}
+
+.button_outline {
+  border: 2px solid var(--background-filled);
 }
 
 .button__text {
@@ -239,6 +255,11 @@ ul {
   height: 100px;
 }
 
+.trending-collection__primary-photo,
+.trending-collection__additional-photo {
+  cursor: pointer;
+}
+
 .trending-collection__info {
   margin-top: 15px;
   display: flex;
@@ -271,4 +292,49 @@ ul {
 
 .artist-card__name {
   font-size: 16px;
+}
+
+.top-rated-artists__cards {
+  margin-top: 60px;
+}
+
+.top-rated-artists__avatar {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 20px;
+}
+
+.top-rated-artists__card {
+  background-color: var(--color-background-secondary);
+  width: 240px;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+.top-rated-artists__additional-info {
+  margin-top: 5px;
+}
+
+.top-rated-artists__label {
+  color: var(--color-caption);
+  line-height: var(--line-height-l);
+}
+
+.top-rated-artists__price {
+  color: var(--color-text);
+  line-height: var(--line-height-l);
+}
+
+.top-rated-artists__ranking-number {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  color: var(--color-caption);
+  background-color: var(--background-color-dark);
+  line-height: 30px;
 }
