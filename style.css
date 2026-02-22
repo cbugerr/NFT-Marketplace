@@ -51,9 +51,15 @@ ul {
   /* border: 1px solid red; */
 }
 
+.heading-h2 {
+  font-size: 51px;
+  font-weight: 600;
+  line-height: 110%;
+}
+
 .heading-h3 {
   font-size: var(--font-h3);
-
+  line-height: 120%;
   font-weight: var(--font-weight-semibold);
 }
 
@@ -132,11 +138,13 @@ ul {
   background-color: var(--background-filled);
 }
 
-.button_outline {
-  border: 2px solid var(--background-filled);
+.button_filled-light {
+  background-color: var(--color-text);
+  color: #2b2b2b;
 }
 
-.button__text {
+.button_outline {
+  border: 2px solid var(--background-filled);
 }
 
 .button__icon {
@@ -232,9 +240,6 @@ ul {
   justify-content: space-between;
 }
 
-.trending-collection__card {
-}
-
 .photo-radius {
   border-radius: 20px;
 }
@@ -282,6 +287,7 @@ ul {
   color: var(--color-text);
   font-size: var(--font-h5);
   font-weight: 600;
+  line-height: 140%;
 }
 
 .artist-card {
@@ -292,6 +298,7 @@ ul {
 
 .artist-card__name {
   font-size: 16px;
+  line-height: 140%;
 }
 
 .top-rated-artists__cards {
@@ -436,4 +443,186 @@ ul {
 
 .categories__card:nth-child(8) .categories__photo-wrapper::after {
   content: url(img/Planet.png);
+}
+
+.discover__cards-wrapper {
+  margin-top: 60px;
+}
+
+.discover__card {
+  overflow: hidden;
+}
+
+.discover__image {
+  width: 330px;
+  height: 296px;
+
+  object-fit: cover;
+}
+
+.discover__info {
+  background-color: var(--color-background-secondary);
+  padding: 20px 30px;
+}
+
+.heading-h5_margin {
+  margin-bottom: 5px;
+}
+
+.discover__additional-info {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.discover__label {
+  color: var(--color-caption);
+  font-size: var(--font-caption);
+  display: block;
+  line-height: var(--line-height-s);
+  margin-bottom: 8px;
+}
+
+.discover__price {
+  color: var(--color-text);
+  line-height: var(--line-height-l);
+}
+
+.discover__additional-info-card_right {
+  text-align: right;
+}
+
+.highlight {
+  background-image:
+    linear-gradient(#a259ff00, #a259ff), url(img/mushrooms-background.png);
+  padding-top: 360px;
+  padding-bottom: 60px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position-y: center;
+}
+
+.highlight__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.highlight__info-artist {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.artist-card_background-dark {
+  background-color: var(--color-background-secondary);
+}
+
+.highlight__artist-card {
+  padding: 10px 20px;
+  align-self: flex-start;
+}
+
+.highlight__artist {
+  align-self: flex-start;
+}
+
+.highlight__button {
+  align-self: flex-start;
+}
+
+.highlight__auction-timer {
+  background-color: rgba(59, 59, 59, 0.5);
+  padding: 30px;
+  color: var(--color-text);
+  backdrop-filter: blur(10px);
+}
+
+.highlight__timer {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.highlight__time {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.highlight__label,
+.highlight__number-label {
+  font-size: var(--font-caption);
+  line-height: var(--line-height-s);
+}
+
+.highlight__number {
+  font-size: var(--font-h3);
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.highlight__divider {
+  font-size: var(--font-h4);
+  font-weight: 700;
+  line-height: var(--line-height-l);
+}
+
+.promotion__wrapper {
+  display: flex;
+  background-color: var(--color-background-secondary);
+  padding: 60px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.promotion__img {
+  width: 425px;
+  height: 310px;
+  object-fit: cover;
+}
+
+.promotion__info {
+  width: 425px;
+}
+
+.promotion__headline {
+  display: inline-block;
+}
+
+.promotion__subhead {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 40px;
+}
+
+.form-subscribe {
+  position: relative;
+  overflow: hidden;
+}
+
+.form-subscribe__button {
+  box-shadow: none;
+  border: none;
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  cursor: pointer;
+}
+
+.form-subscribe__field {
+  padding-block: 19px;
+  padding-left: 20px;
+  width: 100%;
+  padding-right: 223px;
+  line-height: var(--line-height-l);
+}
+
+.form-subscribe__field::placeholder {
+  font-size: 13px;
+}
+
+.form-subscribe__field:focus {
+  outline: none;
 }
