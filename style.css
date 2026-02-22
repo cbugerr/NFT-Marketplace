@@ -626,3 +626,62 @@ ul {
 .form-subscribe__field:focus {
   outline: none;
 }
+
+.footer {
+  background-color: var(--color-background-secondary);
+}
+
+.footer__info {
+  padding-inline: 29px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.footer__additional-info {
+  margin-top: 30px;
+  width: 238px;
+}
+
+.footer__text {
+  color: #ccc;
+  line-height: 140%;
+}
+
+.footer__join {
+  margin-top: 20px;
+}
+
+.footer__social-links {
+  margin-top: 15px;
+  display: flex;
+
+  gap: 10px;
+}
+
+.footer__nav {
+  margin-top: 25px;
+}
+
+.footer__menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer__subscribe-wrapper {
+  margin-top: 25px;
+}
+
+.footer__subscribe-text {
+  width: 330px;
+  margin-bottom: 20px;
+}
+
+.footer__copy {
+  border-top: 1px solid var(--color-caption);
+  padding-top: 20px;
+  line-height: 110%;
+  font-size: 12px;
+  color: #ccc;
+}
